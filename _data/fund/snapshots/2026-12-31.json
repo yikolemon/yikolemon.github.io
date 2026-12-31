@@ -1,0 +1,28 @@
+{
+  "note": "按 2026-12-31 上午各 App 截图中的逐只基金明细记录，场外净值日期存在滞后；资产金额按单只基金明细口径保留，不单列或分摊买入中金额。159632 已清仓，累计已实现收益 63.11 元继续保留。",
+  "realized": {
+    "huaan_nasdaq100_etf": 63.11
+  },
+  "holdings": [
+    { "id": "nanfang_nasdaq100", "invested": 600.00, "value": 591.77 },
+    { "id": "morgan_sp500", "invested": 568.00, "value": 560.78 },
+    { "id": "morgan_nasdaq100", "invested": 568.00, "value": 559.10 },
+    { "id": "guangfa_nasdaq100", "invested": 3422.00, "value": 3449.74 },
+    { "id": "huaan_nasdaq100", "invested": 75.00, "value": 68.19 },
+    { "id": "dacheng_nasdaq100", "invested": 130.00, "value": 117.07 },
+    { "id": "zhaoshang_nasdaq100", "invested": 100.00, "value": 91.35 },
+    { "id": "guotai_nasdaq100", "invested": 520.00, "value": 481.15 },
+    { "id": "jingshun_na_tech", "invested": 200.00, "value": 166.01 },
+    { "id": "tianhong_nasdaq100", "invested": 5200.00, "value": 5209.40 },
+    { "id": "guangfa_nasdaq100_zx", "invested": 20.00, "value": 18.22 },
+    { "id": "guangfa_nasdaq100_f", "invested": 200.00, "value": 182.24 },
+    { "id": "nanfang_nasdaq100_i", "invested": 10200.00, "value": 10075.06 },
+    { "id": "wanjia_nasdaq100", "invested": 260.01, "value": 261.12 },
+    { "id": "wanjia_nasdaq100_zx", "invested": 2965.00, "value": 2991.27 },
+    { "id": "jianxin_nasdaq100", "invested": 500.00, "value": 502.42 },
+    { "id": "jianxin_nasdaq100_zx", "invested": 2150.00, "value": 2166.50 },
+    { "id": "nanfang_nasdaq100_a_zx", "invested": 630.00, "value": 621.25 },
+    { "id": "tianhong_nasdaq100_d", "invested": 4600.00, "value": 4638.64 },
+    { "id": "tianhong_sp500_d", "invested": 4500.00, "value": 4498.06 }
+  ]
+}
